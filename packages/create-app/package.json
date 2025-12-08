@@ -56,7 +56,7 @@
     ]
   },
   "dependencies": {
-    "esbuild": "0.25.5"
+    "esbuild": "0.27.1"
   },
   "devDependencies": {
     "@shopify/cli-kit": "3.82.0",
